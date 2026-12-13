@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-parameter-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-parameter-load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_parameter_load
+    libfuzzer: true
+    timeout: 30

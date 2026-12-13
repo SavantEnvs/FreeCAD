@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-dxf-read
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-dxf-read/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_dxf_read
+    libfuzzer: true
+    timeout: 30

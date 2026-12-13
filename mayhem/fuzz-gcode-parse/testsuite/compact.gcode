@@ -1,0 +1,4 @@
+G0X1Y2Z3 G1X-4.5Y+6e1F120 ;comment
+(tool change) M6 T2 S1000 M3
+G2 X1 Y1 I0.5 J-0.5 K0
+G38.2 Z-10 F10

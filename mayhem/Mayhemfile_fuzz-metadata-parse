@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-metadata-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-metadata-parse/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_metadata_parse
+    libfuzzer: true
+    timeout: 30

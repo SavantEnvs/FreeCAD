@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-document-open
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-document-open/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_document_open
+    libfuzzer: true
+    timeout: 30

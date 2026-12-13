@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-quantity-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-quantity-parse/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_quantity_parse
+    libfuzzer: true
+    timeout: 30

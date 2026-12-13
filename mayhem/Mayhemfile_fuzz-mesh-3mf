@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-mesh-3mf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mesh-3mf/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_mesh_3mf
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,1 @@
+10 mm + 2 in * cos(30 deg)

@@ -1,0 +1,9 @@
+project: savantenvs/FreeCAD
+target: fuzz-expression-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-expression-parse/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_expression_parse
+    libfuzzer: true
+    timeout: 30

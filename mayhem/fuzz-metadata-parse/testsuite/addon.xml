@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+<name>Demo</name>
+<description>d</description>
+<version>1.2.3-beta4</version>
+<date>2024-01-01</date>
+<maintainer email="a@b.c">A</maintainer>
+<license file="LICENSE">LGPL-2.1</license>
+<url type="repository" branch="main">https://example.com/x</url>
+<depend optional="true" version_gte="0.21">Part</depend>
+<conflict>Other</conflict>
+<freecadmin>0.20</freecadmin>
+<tag>t</tag>
+<content>
+<workbench>
+<name>W</name>
+<classname>WB</classname>
+<subdirectory>./</subdirectory>
+<icon>i.svg</icon>
+<pythonmin>3.8</pythonmin>
+</workbench>
+<macro><name>M</name><file>m.FCMacro</file></macro>
+</content>
+</package>
